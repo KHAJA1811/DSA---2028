@@ -21,4 +21,8 @@ A code repo for Daily Data Structures &amp; Algorithms practice in Java.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KHAJA1811/DSA---2028/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0009-palindrome-number](https://github.com/KHAJA1811/DSA---2028/tree/main/0009-palindrome-number/) | Easy |
 <!---LeetCode Topics End-->
