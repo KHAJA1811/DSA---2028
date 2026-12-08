@@ -9,8 +9,7 @@ class Solution {
                 count = Math.max(count, current_count);
             } else {
                 
-                    current_count = 0;
-                
+                current_count = 0;
             }
         }
         return count;
