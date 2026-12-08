@@ -3,15 +3,16 @@ class Solution {
         int count = 0;
         int current_count = 0;
 
-        for(int i = 0; i < nums.length; i++) {
-            if (nums[i] == 1){
+        for(int num : nums) {
+            if (num == 1){
                 current_count ++;
-                count = Math.max(count, current_count);
             } else {
-                
+                if(current_count > count){
+                    count = current_count;
+                }
                 current_count = 0;
             }
         }
-        return count;
+        return current_count > count ? current_count : count;
     }
 }
