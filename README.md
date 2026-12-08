@@ -24,5 +24,6 @@ A code repo for Daily Data Structures &amp; Algorithms practice in Java.
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0007-reverse-integer](https://github.com/KHAJA1811/DSA---2028/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/KHAJA1811/DSA---2028/tree/main/0009-palindrome-number/) | Easy |
 <!---LeetCode Topics End-->
