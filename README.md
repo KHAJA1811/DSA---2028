@@ -8,6 +8,7 @@ A code repo for Daily Data Structures &amp; Algorithms practice in Java.
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KHAJA1811/DSA---2028/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KHAJA1811/DSA---2028/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0283-move-zeroes](https://github.com/KHAJA1811/DSA---2028/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/KHAJA1811/DSA---2028/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/KHAJA1811/DSA---2028/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1929-concatenation-of-array](https://github.com/KHAJA1811/DSA---2028/tree/main/1929-concatenation-of-array/) | Easy |
@@ -42,4 +43,5 @@ A code repo for Daily Data Structures &amp; Algorithms practice in Java.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KHAJA1811/DSA---2028/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0283-move-zeroes](https://github.com/KHAJA1811/DSA---2028/tree/main/0283-move-zeroes/) | Easy |
 <!---LeetCode Topics End-->
