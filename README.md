@@ -11,6 +11,7 @@ A code repo for Daily Data Structures &amp; Algorithms practice in Java.
 | [0189-rotate-array](https://github.com/KHAJA1811/DSA---2028/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/KHAJA1811/DSA---2028/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/KHAJA1811/DSA---2028/tree/main/0485-max-consecutive-ones/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/KHAJA1811/DSA---2028/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/KHAJA1811/DSA---2028/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/KHAJA1811/DSA---2028/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1929-concatenation-of-array](https://github.com/KHAJA1811/DSA---2028/tree/main/1929-concatenation-of-array/) | Easy |
@@ -48,4 +49,8 @@ A code repo for Daily Data Structures &amp; Algorithms practice in Java.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KHAJA1811/DSA---2028/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/KHAJA1811/DSA---2028/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/KHAJA1811/DSA---2028/tree/main/0283-move-zeroes/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1207-unique-number-of-occurrences](https://github.com/KHAJA1811/DSA---2028/tree/main/1207-unique-number-of-occurrences/) | Easy |
 <!---LeetCode Topics End-->
