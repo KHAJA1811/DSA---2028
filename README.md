@@ -8,6 +8,7 @@ A code repo for Daily Data Structures &amp; Algorithms practice in Java.
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KHAJA1811/DSA---2028/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KHAJA1811/DSA---2028/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0169-majority-element](https://github.com/KHAJA1811/DSA---2028/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/KHAJA1811/DSA---2028/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/KHAJA1811/DSA---2028/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/KHAJA1811/DSA---2028/tree/main/0485-max-consecutive-ones/) | Easy |
@@ -52,5 +53,22 @@ A code repo for Daily Data Structures &amp; Algorithms practice in Java.
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/KHAJA1811/DSA---2028/tree/main/0169-majority-element/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/KHAJA1811/DSA---2028/tree/main/1207-unique-number-of-occurrences/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/KHAJA1811/DSA---2028/tree/main/0169-majority-element/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/KHAJA1811/DSA---2028/tree/main/0169-majority-element/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/KHAJA1811/DSA---2028/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/KHAJA1811/DSA---2028/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
