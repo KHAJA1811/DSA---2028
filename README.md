@@ -13,6 +13,7 @@ A code repo for Daily Data Structures &amp; Algorithms practice in Java.
 | [0283-move-zeroes](https://github.com/KHAJA1811/DSA---2028/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/KHAJA1811/DSA---2028/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/KHAJA1811/DSA---2028/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0724-find-pivot-index](https://github.com/KHAJA1811/DSA---2028/tree/main/0724-find-pivot-index/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/KHAJA1811/DSA---2028/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/KHAJA1811/DSA---2028/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/KHAJA1811/DSA---2028/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -25,6 +26,7 @@ A code repo for Daily Data Structures &amp; Algorithms practice in Java.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/KHAJA1811/DSA---2028/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0724-find-pivot-index](https://github.com/KHAJA1811/DSA---2028/tree/main/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/KHAJA1811/DSA---2028/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
